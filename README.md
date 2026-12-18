@@ -1,6 +1,6 @@
 # COM4008 Space Invaders - Improved Version (Ramzy)
 
-This is my individual improved version of the group Space Invaders game for COM4008 Programming Concepts (Coursework 2).
+This is my individual improved version of the group Space Invaders game for COM4008 Programming Concepts (CW1 PROJECT).
 
 After the tutor feedback, I focused on improving the visual presentation and sound effects while keeping the original game rules. My changes are a new player ship image, redesigned barriers, a star background, sound effects, explosion rings and a red border when the player is hit.
 
