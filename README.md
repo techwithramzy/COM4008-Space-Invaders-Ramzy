@@ -1,7 +1,10 @@
 # COM4008 Space Invaders - Improved Version (Ramzy)
 
-This is my individual improvement of our group Space Invaders game for COM4008 Programming Concepts (Coursework 2). The teacher's feedback was to make the game look nicer and add sounds and a few effects. I started from our final group game and changed only the look and sound. **The game rules are the same.**
+This repository contains my individual improved version of the group Space Invaders game developed for COM4008 Programming Concepts (Coursework 2).
 
+Following tutor feedback, I focused on improving the visual presentation, sound effects and overall gameplay experience while retaining the original core game mechanics.
+
+My improvements include updated player graphics, redesigned barriers, a star-filled background, sound effects, explosion animations and visual damage feedback.
 ## How to run
 1. Install Python 3 and PyGame: `pip install pygame`
 2. Download all the files and keep them together in one folder. The game needs the `.py` file, the `.png` images and the `sounds` folder in the same place.
